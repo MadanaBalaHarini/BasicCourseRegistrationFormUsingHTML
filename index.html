@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=S, initial-scale=1.0" />
+    <title>Course Registration Form</title>
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/128/2991/2991110.png"
+    />
+  </head>
+  <body>
+    <h2>Course Registration From</h2>
+    <form action="/Forms/response.html" style="width: 420px">
+      <fieldset>
+        <legend><b>Personal Details</b></legend>
+        <table>
+          <tr>
+            <td><label for="FName">First Name</label></td>
+            <td>
+              <input
+                name="FirstName"
+                type="text"
+                placeholder="Ex: Harini"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="surname">Surname</label></td>
+            <td>
+              <input name="Surname" type="text" placeholder="Ex: M" required />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="MobileNum">Mobile number</label>
+            </td>
+            <td>
+              <input
+                name="MobileNumber"
+                type="tel"
+                placeholder="Ex: 701-391-4337"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Email</label></td>
+            <td>
+              <input
+                name="Email"
+                type="email"
+                placeholder="Ex: harini@gmail.com"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Password">Password</label></td>
+            <td>
+              <input
+                name="Password"
+                type="password"
+                placeholder="min 5 characters"
+                minlength="5"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="Password">Confirm Password</label>
+            </td>
+            <td>
+              <input
+                name="Password"
+                type="password"
+                placeholder="min 5 characters"
+                minlength="5"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input name="Date" type="date" required /></td>
+          </tr>
+          <tr>
+            <td><label for="gender">Gender</label></td>
+            <td>
+              <input type="radio" name="gender" value="Male" /><label
+                >Male</label
+              >
+              <input type="radio" name="gender" value="Female" /><label
+                >Female</label
+              >
+              <input type="radio" name="gender" value="Custom" /><label
+                >Custom</label
+              >
+            </td>
+          </tr>
+          <tr>
+            <td><label>Select Country</label></td>
+            <td>
+              <select>
+                <option>---Select Country---</option>
+                <option name="Country" value="INDIA">INDIA</option>
+                <option name="Country" value="USA">USA</option>
+                <option name="Country" value="UK">UK</option>
+                <option name="Country" value="CANADA">CANADA</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label>Upload Picture</label></td>
+            <td><input type="file" /></td>
+          </tr>
+        </table>
+        <input type="reset" />
+      </fieldset>
+      <fieldset>
+        <legend><b>Course Details</b></legend>
+        <table>
+          <tr>
+            <td><label for="SelectCourse">Select Course</label></td>
+          </tr>
+          <tr>
+            <td>
+              <select>
+                <option value="courses">--choose course--</option>
+                <option value="Python FullStack">Python FullStack</option>
+                <option value="Java FullStack">Java FullStack</option>
+                <option value="Data Science">Data Science</option>
+                <option value="MERN Stack">Web Development</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="delivery mode">Delivery Mode</label>
+              <input type="radio" name="mode" value="Online" /><label
+                >Online</label
+              >
+              <input type="radio" name="mode" value="Offline" /><label
+                >Offline</label
+              >
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Comments">Comments</label></td>
+          </tr>
+          <tr>
+            <td>
+              <textarea
+                rows="5"
+                cols="35"
+                style="resize: none"
+                name="feedback"
+                id=""
+              ></textarea>
+            </td>
+          </tr>
+        </table>
+        <input type="submit" />
+      </fieldset>
+    </form>
+  </body>
+</html>
